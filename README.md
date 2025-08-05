@@ -221,8 +221,8 @@ Proyek ini dilisensikan di bawah MIT License - lihat file [LICENSE](LICENSE) unt
 
 **Adzi Bilal**
 - Website: [https://adzibilal.com](https://adzibilal.com)
-- Email: [your-email@example.com]
-- LinkedIn: [your-linkedin]
+- Email: [adzibilal02@gmail.com]
+- LinkedIn: [https://www.linkedin.com/in/adzibilal/]
 
 ## 🙏 Acknowledgments
 
